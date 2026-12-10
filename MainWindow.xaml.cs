@@ -31,11 +31,13 @@ namespace Service_Center
             // Ролеве розмежування доступу (RBAC):
             if (employee.PositionId == (int)PositionRole.SalesConsultant)
             {
+                tabDashboard.Visibility = Visibility.Collapsed;
                 tabSuppliers.Visibility = Visibility.Collapsed;
                 tabAdmin.Visibility = Visibility.Collapsed;
             }
             else if (employee.PositionId == (int)PositionRole.ServiceEngineer)
             {
+                tabDashboard.Visibility = Visibility.Collapsed;
                 tabSales.Visibility = Visibility.Collapsed;
                 tabSuppliers.Visibility = Visibility.Collapsed;
                 tabAdmin.Visibility = Visibility.Collapsed;
